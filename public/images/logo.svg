@@ -1,0 +1,13 @@
+<svg width="168" height="36" viewBox="0 0 168 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="36" height="36" rx="10" fill="url(#paint0_linear)"/>
+  <path d="M11 18.5C11 14.3579 14.3579 11 18.5 11H24.5V14.8H18.5C16.4565 14.8 14.8 16.4565 14.8 18.5C14.8 20.5435 16.4565 22.2 18.5 22.2H21.7V18.5H25.5V26H18.5C14.3579 26 11 22.6421 11 18.5Z" fill="white"/>
+  <text x="48" y="24" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">
+    Grafterr
+  </text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="0" y1="18" x2="36" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+</svg>

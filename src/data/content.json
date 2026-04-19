@@ -1,0 +1,82 @@
+{
+  "navigation": {
+    "logo": {
+      "src": "/images/logo.svg",
+      "alt": "Grafterr"
+    },
+    "links": [
+      { "id": 1, "label": "Products", "href": "#products" },
+      { "id": 2, "label": "Solutions", "href": "#solutions" }
+    ],
+    "cta": {
+      "label": "Get Started",
+      "href": "#contact"
+    }
+  },
+  "hero": {
+    "headlinePrefix": "The leading",
+    "headlineGradient": "technology provider",
+    "headlineSuffix": "for restaurants",
+    "subheadline": "Grafterr empowers restaurants with cutting-edge tools — from point of sale to kitchen management — so you can focus on what matters: great food and happy guests.",
+    "cta": {
+      "label": "Start for free",
+      "href": "#contact"
+    },
+    "decorativeShapes": [
+      {
+        "id": "shape-teal",
+        "type": "circle",
+        "color": "teal",
+        "size": 220
+      },
+      {
+        "id": "shape-coral",
+        "type": "rectangle",
+        "color": "coral",
+        "size": 140
+      }
+    ]
+  },
+  "featuresSection": {
+    "title": "Everything you need to",
+    "titleAccent": "grow your business",
+    "subtitle": "Powerful products designed specifically for the restaurant industry",
+    "products": [
+      {
+        "id": "pos",
+        "name": "Point of Sale",
+        "description": "A fast, intuitive POS system built for the pace of restaurant service. Manage orders, payments, and tables with ease.",
+        "image": "/images/pos.png",
+        "tag": "Core Product",
+        "color": "#3b82f6",
+        "features": ["Order management", "Split payments", "Real-time reporting"]
+      },
+      {
+        "id": "self-service",
+        "name": "Self-Service",
+        "description": "Let your guests order and pay at their own pace with sleek kiosk and QR-code solutions that reduce wait times.",
+        "image": "/images/self-service.png",
+        "tag": "Guest Experience",
+        "color": "#14b8a6",
+        "features": ["QR ordering", "Kiosk mode", "Custom branding"]
+      },
+      {
+        "id": "kitchen",
+        "name": "Kitchen Management",
+        "description": "Keep your kitchen running smoothly with digital order tickets, prep timers, and station-specific displays.",
+        "image": "/images/kitchen.png",
+        "tag": "Operations",
+        "color": "#f97316",
+        "features": ["Digital tickets", "Prep timers", "Station displays"]
+      }
+    ],
+    "carousel": {
+      "itemsPerView": {
+        "mobile": 1,
+        "tablet": 2,
+        "desktop": 3
+      },
+      "showArrows": true
+    }
+  }
+}

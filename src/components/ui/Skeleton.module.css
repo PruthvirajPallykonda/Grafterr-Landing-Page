@@ -1,0 +1,45 @@
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-surface) 25%,
+    var(--color-surface-2) 50%,
+    var(--color-surface) 75%
+  );
+  background-size: 400px 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+
+.widthFull { width: 100%; }
+.width90 { width: 90%; }
+.width80 { width: 80%; }
+.width70 { width: 70%; }
+.width60 { width: 60%; }
+.width50 { width: 50%; }
+.width40 { width: 40%; }
+.width150 { width: 150px; }
+.width120 { width: 120px; }
+.width110 { width: 110px; }
+.width70px { width: 70px; }
+
+.heightBase { height: 1rem; }
+.height16 { height: 16px; }
+.height20 { height: 20px; }
+.height22 { height: 22px; }
+.height24 { height: 24px; }
+.height32 { height: 32px; }
+.height44 { height: 44px; }
+.height48 { height: 48px; }
+.height52 { height: 52px; }
+.height56 { height: 56px; }
+.height200 { height: 200px; }
+
+.radius6 { border-radius: 6px; }
+.radius8 { border-radius: 8px; }
+.radius12 { border-radius: 12px; }
+.radius16 { border-radius: 16px; }
+.radiusPill { border-radius: 999px; }
+
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
